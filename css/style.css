@@ -1,0 +1,91 @@
+.logo-circle{
+    width:48px;
+    height:48px;
+    border-radius:50%;
+    background:linear-gradient(135deg,#f97316,#ef4444);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    box-shadow:0 .5rem 1rem rgba(0,0,0,.15);
+}
+
+small{
+    font-size:14px;
+    color:#6c757d;
+}
+.nav-btn{
+    transition:all .3s ease;
+}
+
+.nav-btn:hover{
+    color:#fd7e14 !important;
+    transform:scale(1.1);
+}
+
+.profile-img{
+    width:40px;
+    height:40px;
+    border-radius:50%;
+    object-fit:cover;
+    border:2px solid #fd7e14;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.profile-img:hover{
+    transform:scale(1.1);
+}
+
+/* Custom Button & Icon Layouts */
+.btn-icon-square {
+  width: 48px;
+  height: 48px;
+}
+
+.btn-gradient-orange {
+  background: linear-gradient(to right, #ffc107, #dc3545);
+  border: none;
+  color: #fff;
+  transition: opacity 0.2s ease-in-out;
+}
+
+.btn-gradient-orange:hover {
+  opacity: 0.9;
+  color: #fff;
+}
+
+/* Custom Containers & Responsive Typography */
+.recipe-card-min-height {
+  min-height: 750px;
+}
+
+@media (min-width: 992px) {
+  .recipe-card-min-height {
+    height: 750px;
+  }
+}
+
+@media (min-width: 768px) {
+  .fs-md-custom-title {
+    font-size: 2.5rem !important; /* Emulates a clean display-style heading on desktop */
+  }
+}
+
+/* Horizontal Tab Scroll Fix */
+.tabs-scroll-x {
+  overflow-x: auto;
+  overflow-y: hidden;
+  white-space: nowrap;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Custom Tab Styling */
+#recipeTabs .nav-link {
+  border: none;
+  border-bottom: 2px solid transparent;
+  background: transparent;
+}
+#recipeTabs .nav-link.active {
+  border-bottom-color: #ffc107 !important;
+  color: #ffc107 !important;
+}
